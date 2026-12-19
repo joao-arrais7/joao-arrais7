@@ -1,5 +1,8 @@
 <!-- ░▒▓ HEADER ▓▒░ -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F0FF,50:7B2FF7,100:FF00E5&height=200&section=header&text=Jo%C3%A3o%20Paulo&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=Java%20Back-end%20%C2%B7%20Data%20%26%20Automation&descAlignY=58&descSize=18&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F0FF,50:7B2FF7,100:FF00E5&height=140&section=header&animation=fadeIn" />
+
+<h1 align="center">João Arrais</h1>
+<p align="center"><b>Java Back-end · Data & Automation</b></p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F0FF&center=true&vCenter=true&width=640&lines=%3E+Booting+developer+profile...;%3E+Java+back-end+developer;%3E+Data+%26+Automation+%40+ALECE;%3E+Computer+Science+student;%3E+Status%3A+turning+coffee+into+code_" />
