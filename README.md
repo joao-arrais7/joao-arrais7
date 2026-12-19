@@ -1,99 +1,45 @@
-<div align="center">
-
-# João Arrais
-
-<img src="https://readme-typing-svg.demolab.com/?lines=Atuo+na+%C3%A1rea+de+Dados;Migrando+para+Fullstack+%26+Back-end+Java;Cursando+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o;Sempre+aprendendo+algo+novo;&font=Fira%20Code&center=true&width=500&height=50&color=0e75b6&vCenter=true&size=22" alt="typing animation" />
-
-<img src="https://komarev.com/ghpvc/?username=joao-arrais7&label=Visualizações%20do%20perfil&color=0e75b6&style=flat" alt="profile views" />
-
-</div>
-
----
-
-## 👋 Sobre mim
-
-Atualmente atuo na área de **Dados** e curso **Ciência da Computação**, direcionando meus estudos para **Desenvolvimento Fullstack** e **Back-end com Java**. Tenho passagem por diferentes frentes — lógica, web, automação — e estou construindo uma base sólida em **Java** e **JavaScript** através de projetos pessoais.
-
-- 🎯 Em busca de oportunidades como **Desenvolvedor(a) Fullstack ou Back-end Júnior** — estágio, vaga júnior ou trainee
-- 💼 Atuando profissionalmente na área de **Dados**
-- 🎓 Cursando **Ciência da Computação**
-- 🔭 Construindo projetos em **Java** com persistência de dados (JDBC + SQLite)
-- 🌱 Aprofundando conhecimento em **Spring**, **React** e **SQL**
-- 🛠️ Versionamento de todo o trabalho com **Git/GitHub**
-- 📫 Aberto a contato e oportunidades — converse comigo pelo [GitHub](https://github.com/joao-arrais7)
-
----
-
-## 🧰 Stack Técnica
-
-<table>
-<tr>
-<td valign="top" width="50%">
-
-**Linguagens**
-
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-
-**Banco de Dados & Persistência**
-
-<img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" />
-<img src="https://img.shields.io/badge/JDBC-ED8B00?style=for-the-badge&logo=java&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-
-</td>
-<td valign="top" width="50%">
-
-**Ferramentas**
-
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-
-**Em aprofundamento**
-
-<img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
-
-</td>
-</tr>
-</table>
-
----
-
-## 📌 Projetos em destaque
-
-- 📚 **[crud-livros-java-sqlite](https://github.com/joao-arrais7/crud-livros-java-sqlite)** — CRUD de livros em Java com persistência em SQLite
-- ✅ **[Task-Manager_java](https://github.com/joao-arrais7/Task-Manager_java)** — Gerenciador de tarefas em Java
-
-> 💡 Fixe estes repositórios na sua página de perfil também: vá em `github.com/joao-arrais7` → **Customize your pins** → selecione os repositórios. Isso os mostra como cards nativos do GitHub, sem depender de serviço externo.
-
----
-
-## 📊 Estatísticas do GitHub
+<h1 align="center">Hi, I'm João Paulo 👋</h1>
+<p align="center"><b>Developer · Data & Automation</b> · Fortaleza, Brazil</p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=joao-arrais7&show_icons=true&theme=default&count_private=true" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joao-arrais7&layout=compact&theme=default" alt="Top languages" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=joao-arrais7&theme=default" alt="GitHub streak" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Excel_/_Power_Query-217346?style=flat&logo=microsoftexcel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power_Automate-0066FF?style=flat&logo=powerautomate&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
 </p>
 
 ---
 
-## 🐍 Atividade de contribuições
+### 👨‍💻 About me
+IT intern working with **data and automation** in the public sector, with a development background in **Java**, **Python** and **JavaScript / front-end**. I like turning slow, manual work into simple tools and clear data.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/joao-arrais7/joao-arrais7/output/github-contribution-grid-snake.svg" alt="snake game" />
-</p>
+### 💼 Current role: IT Intern – Automation & Data
+**Legislative Assembly of Ceará (ALECE)** · since Jul 2026
+- Automate recurring spreadsheet work with Excel, Power Query and Python
+- Organize and clean data so reports are faster and more reliable
+- Building a pilot that moves a manual spreadsheet workflow into SharePoint Lists + Power Automate
+- Research automation tools for the team and give first-level Microsoft 365 / Teams support
 
----
+### 🧰 Skills
+| Area | Tools |
+|---|---|
+| **Data & Automation** | Python · Excel · Power Query · Power Automate · SharePoint Lists |
+| **Back-end** | Java · Python |
+| **Front-end** | JavaScript · HTML · CSS · React Native |
+| **Tools** | Git · GitHub · Microsoft 365 · Teams |
+| **Learning now** | TypeScript · SQL |
 
-<div align="center">
+### 🎓 Training
+- **Java Development Track**, Residência em TIC 20 – Capacita iRede (240h, Dec 2026)
+- **IT degree** (in progress, expected 2028)
 
-### 🚀 Migrando de Dados para Fullstack / Back-end Java — um commit por vez.
+### 🚀 Next up
+A full-stack app that answers questions about public data, from a Python data pipeline to a web interface with an AI layer.
 
-</div>
+### 📫 Contact
+<a href="LINK_DO_LINKEDIN">LinkedIn</a> · open to junior roles in data, automation, back-end and front-end
