@@ -101,6 +101,13 @@ a1f9c3e  (HEAD -> main)  shipping Java back-ends and data automations
 
 ---
 
+### 🐍 `$ ./snake --eat contributions`
+<p align="center">
+  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/snake-neon.svg" />
+</p>
+
+---
+
 ### 🛰️ Power levels
 ```text
 [SYS] Java / back-end       ██████████  advanced
