@@ -1,45 +1,63 @@
-<h1 align="center">Hi, I'm João Paulo 👋</h1>
-<p align="center"><b>Developer · Data & Automation</b> · Fortaleza, Brazil</p>
-
+<h1 align="center">João Paulo · <code>git checkout -b full-stack</code></h1>
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Excel_/_Power_Query-217346?style=flat&logo=microsoftexcel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power_Automate-0066FF?style=flat&logo=powerautomate&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
+  <i>Currently on the <b>data</b> branch. Opening a pull request into <b>full-stack</b>.</i><br/>
+  📍 Fortaleza, Brazil · ☕ Java-powered · 🐍 Python-fluent · 🌐 JS-curious
 </p>
 
 ---
 
-### 👨‍💻 About me
-IT intern working with **data and automation** in the public sector, with a development background in **Java**, **Python** and **JavaScript / front-end**. I like turning slow, manual work into simple tools and clear data.
+### `$ whoami`
+```diff
+- Just an intern who fixes spreadsheets
++ Developer who works with data by day and builds for the web on the side
++ Working with data & automation at the Legislative Assembly of Ceará
++ Goal: become a full-stack developer who still knows where the data comes from
+```
 
-### 💼 Current role: IT Intern – Automation & Data
-**Legislative Assembly of Ceará (ALECE)** · since Jul 2026
-- Automate recurring spreadsheet work with Excel, Power Query and Python
-- Organize and clean data so reports are faster and more reliable
-- Building a pilot that moves a manual spreadsheet workflow into SharePoint Lists + Power Automate
-- Research automation tools for the team and give first-level Microsoft 365 / Teams support
+### `$ git log --oneline career`
+```bash
+a1f9c3e  (HEAD -> full-stack)  learning TypeScript + SQL, next stop: a full-stack app with AI
+7d2b8e0  merge: Java Development Track, Capacita iRede (240h) ✅
+4c6e1a9  feat: Scrum sprints, code review and Git teamwork on a real dev squad
+9b3f2d7  feat: IT intern, Automation & Data @ ALECE (since Jul 2026)
+2e8a0c4  init: university IT degree, first JavaScript and React Native lines
+```
 
-### 🧰 Skills
-| Area | Tools |
+### 🗄️ The data side (my day job)
+- I automate the boring stuff: Excel, Power Query and Python doing in minutes what used to take hours
+- I clean and organize data so reports stop lying
+- I'm building a pilot that turns a manual spreadsheet into **SharePoint Lists + Power Automate**
+
+> Lesson learned: every good app starts with data that makes sense. That's my head start into full-stack.
+
+### 🤝 The team side (Capacita iRede, Java track)
+- **Advanced Java** on real-world problems, not just "Hello World"
+- Worked in **Scrum**: sprints, dailies, planning and retros
+- **Git like a team player**: branches, pull requests, merges and solving conflicts with other devs
+- Learned that clean code matters most when someone else has to read it
+
+### 🧰 Inventory
+| Slot | Equipped |
 |---|---|
-| **Data & Automation** | Python · Excel · Power Query · Power Automate · SharePoint Lists |
-| **Back-end** | Java · Python |
-| **Front-end** | JavaScript · HTML · CSS · React Native |
-| **Tools** | Git · GitHub · Microsoft 365 · Teams |
-| **Learning now** | TypeScript · SQL |
+| 🗄️ **Data** | Python · Excel · Power Query · Power Automate · SharePoint Lists |
+| ⚙️ **Back-end** | Java · Python |
+| 🎨 **Front-end** | JavaScript · HTML · CSS · React Native |
+| 🔧 **Tools** | Git · GitHub · Scrum · Microsoft 365 |
+| 🔓 **Unlocking** | TypeScript · SQL · React · Node.js |
 
-### 🎓 Training
-- **Java Development Track**, Residência em TIC 20 – Capacita iRede (240h, Dec 2026)
-- **IT degree** (in progress, expected 2028)
+### 🗺️ Migration progress: data → full-stack
+```text
+Data & automation   ██████████  in production
+Java back-end       ████████░░  track completed
+Front-end (JS)      █████░░░░░  leveling up
+TypeScript + SQL    ██░░░░░░░░  just started
+Full-stack app + AI ░░░░░░░░░░  coming soon™
+```
 
-### 🚀 Next up
-A full-stack app that answers questions about public data, from a Python data pipeline to a web interface with an AI layer.
+### 🚀 Next release
+A full-stack app that answers questions about public data: a **Python** pipeline underneath, a **web interface** on top, and a bit of **AI** in the middle.
+Star this profile and watch the commits land. ⭐
 
-### 📫 Contact
-<a href="LINK_DO_LINKEDIN">LinkedIn</a> · open to junior roles in data, automation, back-end and front-end
+### 📫 Ping me
+<a href="LINK_DO_LINKEDIN">LinkedIn</a> · open to junior roles in **full-stack**, **back-end** and **data**
+<p align="center"><sub>No spreadsheets were harmed in the making of this profile. Okay, maybe one.</sub></p>
