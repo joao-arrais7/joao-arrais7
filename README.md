@@ -11,7 +11,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/MAIN-JAVA_BACK--END-FF00E5?style=for-the-badge&labelColor=0D1117" />
   <img src="https://img.shields.io/badge/DAY_JOB-DATA_%26_AUTOMATION-00F0FF?style=for-the-badge&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/LOCATION-FORTALEZA_%F0%9F%87%A7%F0%9F%87%B7-7B2FF7?style=for-the-badge&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/LOCATION-FORTALEZA,_BRAZIL-7B2FF7?style=for-the-badge&labelColor=0D1117" />
 </p>
 
 ---
@@ -66,7 +66,7 @@ a1f9c3e  (HEAD -> main)  shipping Java back-ends and data automations
 <br/>
 <img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=7B2FF7" />
 <img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=7B2FF7" />
-<img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=7B2FF7" />
+<img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css&logoColor=7B2FF7" />
 </details>
 
 <details open>
@@ -74,7 +74,7 @@ a1f9c3e  (HEAD -> main)  shipping Java back-ends and data automations
 <br/>
 <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=FFFFFF" />
 <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" />
-<img src="https://img.shields.io/badge/Scrum-0D1117?style=for-the-badge&logo=scrumalliance&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/Scrum-0D1117?style=for-the-badge" />
 <img src="https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=FFFFFF" />
 </details>
 
@@ -103,7 +103,7 @@ a1f9c3e  (HEAD -> main)  shipping Java back-ends and data automations
 
 ### 🐍 `$ ./snake --eat contributions`
 <p align="center">
-  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/snake-neon.svg" />
+  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/joao-arrais7/joao-arrais7/output/github-contribution-grid-snake-dark.svg" />
 </p>
 
 ---
@@ -121,7 +121,7 @@ a1f9c3e  (HEAD -> main)  shipping Java back-ends and data automations
 ---
 
 <p align="center">
-  <a href="LINK_DO_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00F0FF" /></a>
+  <a href="https://www.linkedin.com/in/jo%C3%A3o-arrais-748095341"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
   <br/><sub>Open to roles in <b>Java back-end</b> and <b>data & automation</b></sub>
   <br/><sub><i>No spreadsheets were harmed in the making of this profile. Okay, maybe one.</i></sub>
 </p>
